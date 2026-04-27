@@ -1,0 +1,122 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:jirka-h:haveged:*:*:*:*:*:*:*:*",
+      "reason": "github jirka-h/haveged"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:haveged:haveged:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "(coreutils or coreutils-selinux)",
+      "automake",
+      "glibc",
+      "systemd-devel"
+    ],
+    "Requires": [
+      "haveged = 1.9.19-1",
+      "systemd"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/haveged@1.9.19-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "9155995e36999e1a72b6a0aefc662f5d3e412d8f445bd58d10636e9e7dddb3c8",
+  "metadata_format": 2,
+  "package_dir": "haveged",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/haveged.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "v1.9.19.tar.gz",
+        "gost12": "09b1fb218b01c76e6271a930393cff841e5a76b4fa16a8b9bd3e8cedbf12faaa",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "v1.9.19.tar.gz",
+        "remote_url": "https://github.com/jirka-h/haveged/archive/refs/tags/v1.9.19.tar.gz",
+        "sha256": "acbb05776668657012273be9bb3310e3140b79959aa4538e4cca8d30d40c0b8f",
+        "size": 507441,
+        "token": "https://github.com/jirka-h/haveged/archive/refs/tags/v1.9.19.tar.gz",
+        "wanted": "v1.9.19.tar.gz"
+      },
+      {
+        "dst_name": "haveged.service",
+        "gost12": "e6d8f5be1f00a1d1b9357fafb11f38505cfdb22e9d06a9d55df52150f27ae8c4",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "haveged.service",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/haveged/haveged.service",
+        "sha256": "bdc275f31092ac37b9d455f633861b6ae74b9ef3e737609755ff207a4df084e7",
+        "size": 319,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/haveged/haveged.service",
+        "wanted": "haveged.service"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 2,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.9.19-1",
+    "gost12": "10aeee9aa9d6873f22b00621c852b94dd73b4c66e5152cbfd50eedc43dfc01a0",
+    "license": "GPL-3.0-or-later",
+    "name_tag": "haveged",
+    "preprocessed_sha256": "684b625bf5c2a34a0b086c412a3bf7feb08a97e00dc2c3b1cdef937ccf6eb31e",
+    "release": "1",
+    "sha256": "8fec7a8ec37a446a631bf112ae0f546f47f1f1b96b5ed5f1f01fd54adc697517",
+    "summary": "Entropy generator for systems with a shortage of random data",
+    "url": "http://www.irisa.fr/caps/projects/hipsor",
+    "version": "1.9.19"
+  },
+  "upstream_hints": {
+    "github": [
+      "jirka-h/haveged"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "raw.githubusercontent.com",
+      "www.irisa.fr"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 2,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "v1.9.19.tar.gz",
+      "gost12": "09b1fb218b01c76e6271a930393cff841e5a76b4fa16a8b9bd3e8cedbf12faaa",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "v1.9.19.tar.gz",
+      "remote_url": "https://github.com/jirka-h/haveged/archive/refs/tags/v1.9.19.tar.gz",
+      "sha256": "acbb05776668657012273be9bb3310e3140b79959aa4538e4cca8d30d40c0b8f",
+      "size": 507441,
+      "token": "https://github.com/jirka-h/haveged/archive/refs/tags/v1.9.19.tar.gz",
+      "wanted": "v1.9.19.tar.gz"
+    },
+    {
+      "dst_name": "haveged.service",
+      "gost12": "e6d8f5be1f00a1d1b9357fafb11f38505cfdb22e9d06a9d55df52150f27ae8c4",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "haveged.service",
+      "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/haveged/haveged.service",
+      "sha256": "bdc275f31092ac37b9d455f633861b6ae74b9ef3e737609755ff207a4df084e7",
+      "size": 319,
+      "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/haveged/haveged.service",
+      "wanted": "haveged.service"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "haveged",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.9.19-1",
+    "name": "haveged",
+    "release": "1",
+    "version": "1.9.19"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "haveged.spec",
+    "gost12": "10aeee9aa9d6873f22b00621c852b94dd73b4c66e5152cbfd50eedc43dfc01a0",
+    "preprocessed_sha256": "684b625bf5c2a34a0b086c412a3bf7feb08a97e00dc2c3b1cdef937ccf6eb31e",
+    "sha256": "8fec7a8ec37a446a631bf112ae0f546f47f1f1b96b5ed5f1f01fd54adc697517"
+  }
+}
