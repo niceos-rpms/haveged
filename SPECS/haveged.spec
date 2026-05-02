@@ -12,7 +12,7 @@ Distribution:   NiceOS.Core
 BugURL:         https://bugs.niceos.ru/
 VCS:            https://specs.niceos.ru/rmps/%{name}
 
-Source0:        https://github.com/jirka-h/haveged/archive/refs/tags/v%{version}.tar.gz
+Source0:        https://github.com/jirka-h/haveged/archive/refs/tags/v%{version}.tar.gz#%{name}-%{version}.tar.gz
 Source1:        %{name}.service
 
 BuildRequires:  (coreutils or coreutils-selinux)
@@ -95,9 +95,9 @@ rm -rf %{buildroot}
 %changelog
 * Sat May 02 2026 NiceOS Team <support@niceos.ru> - 1.9.20-1
 - EN: * Update haveged to 1.9.20.
-* Upstream notes: create /dev/shm if missing so haveged can start, fix typo in havege_sample.c, and correct typoed comments in source/build scripts.
+- Upstream notes: create /dev/shm if missing so haveged can start, fix typo in havege_sample.c, and correct typoed comments in source/build scripts.
 - RU: * Обновление haveged до 1.9.20.
-* По upstream: создавать /dev/shm, если он отсутствует, чтобы haveged мог стартовать; исправить опечатку в havege_sample.c; исправить опечатки в комментариях source/build scripts.
+- По upstream: создавать /dev/shm, если он отсутствует, чтобы haveged мог стартовать; исправить опечатку в havege_sample.c; исправить опечатки в комментариях source/build scripts.
 
 
 * Sun Jan 11 2026 NiceOS Team <niceos@ncsgp.ru> - 1.9.19-1
