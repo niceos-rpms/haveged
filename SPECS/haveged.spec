@@ -1,5 +1,5 @@
 Name:           haveged
-Version:        1.9.19
+Version:        1.9.20
 Release:        1%{?dist}
 Summary:        Entropy generator for systems with a shortage of random data
 Summary(ru):    Генератор энтропии для систем с недостатком случайных данных
@@ -93,5 +93,12 @@ rm -rf %{buildroot}
 %{_mandir}/man8/%{name}.8*
 
 %changelog
+* Sat May 02 2026 NiceOS Team <support@niceos.ru> - 1.9.20-1
+- EN: * Update haveged to 1.9.20.
+* Upstream notes: create /dev/shm if missing so haveged can start, fix typo in havege_sample.c, and correct typoed comments in source/build scripts.
+- RU: * Обновление haveged до 1.9.20.
+* По upstream: создавать /dev/shm, если он отсутствует, чтобы haveged мог стартовать; исправить опечатку в havege_sample.c; исправить опечатки в комментариях source/build scripts.
+
+
 * Sun Jan 11 2026 NiceOS Team <niceos@ncsgp.ru> - 1.9.19-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
