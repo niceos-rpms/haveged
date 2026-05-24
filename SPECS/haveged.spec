@@ -1,5 +1,5 @@
 Name:           haveged
-Version:        1.9.20
+Version:        1.9.22
 Release:        1%{?dist}
 Summary:        Entropy generator for systems with a shortage of random data
 Summary(ru):    Генератор энтропии для систем с недостатком случайных данных
@@ -93,6 +93,13 @@ rm -rf %{buildroot}
 %{_mandir}/man8/%{name}.8*
 
 %changelog
+* Mon May 25 2026 NiceOS Team <support@niceos.ru> - 1.9.22-1
+- EN: Update haveged to 1.9.22.
+Upstream change: add ReadWritePaths=/dev/shm to the systemd service so semaphore creation works under ProtectSystem=full sandboxing.
+- RU: Обновить haveged до 1.9.22.
+Изменение upstream: добавить ReadWritePaths=/dev/shm в systemd-сервис, чтобы создание семафора работало при sandboxing ProtectSystem=full.
+
+
 * Sat May 02 2026 NiceOS Team <support@niceos.ru> - 1.9.20-1
 - EN: * Update haveged to 1.9.20.
 - Upstream notes: create /dev/shm if missing so haveged can start, fix typo in havege_sample.c, and correct typoed comments in source/build scripts.
