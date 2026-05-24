@@ -15,7 +15,7 @@ VCS:            https://specs.niceos.ru/rmps/%{name}
 Source0:        https://github.com/jirka-h/haveged/archive/refs/tags/v%{version}.tar.gz#%{name}-%{version}.tar.gz
 Source1:        %{name}.service
 
-BuildRequires:  (coreutils or coreutils-selinux)
+BuildRequires:  coreutils
 BuildRequires:  automake
 BuildRequires:  glibc
 BuildRequires:  systemd-devel
