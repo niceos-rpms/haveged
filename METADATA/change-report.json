@@ -1,6 +1,6 @@
 {
   "actions": [
-    "source_added:haveged-1.9.20.tar.gz",
+    "source_added:haveged-1.9.22.tar.gz",
     "sources_sha256_written",
     "sources_gost_written",
     "lock_written",
@@ -15,9 +15,9 @@
         "old": null
       },
       "evr": {
-        "changed": true,
-        "new": "1.9.20-1",
-        "old": "1.9.19-1"
+        "changed": false,
+        "new": "1.9.22-1",
+        "old": "1.9.22-1"
       },
       "name": {
         "changed": false,
@@ -31,20 +31,20 @@
       },
       "version": {
         "changed": true,
-        "new": "1.9.20",
-        "old": "1.9.19"
+        "new": "1.9.22",
+        "old": "1.9.20"
       }
     },
     "sources": {
       "added": [
-        "haveged-1.9.20.tar.gz"
+        "haveged-1.9.22.tar.gz"
       ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
       "new_total": 2,
       "old_total": 2,
       "removed": [
-        "v1.9.19.tar.gz"
+        "haveged-1.9.20.tar.gz"
       ],
       "unchanged": [
         "haveged.service"
@@ -53,10 +53,10 @@
     "spec": {
       "changed_vs_dst": false,
       "changed_vs_lock": true,
-      "dst_sha256": "3ca98538dde20b3f36bd507017ee12c924d2434ddf81006de096052a695aa969",
+      "dst_sha256": "a81d1ba013eb4afcfc85c86d627388c18829138c3acea3dbfed4f86a0ea00d43",
       "exists_in_core": true,
-      "new_sha256": "3ca98538dde20b3f36bd507017ee12c924d2434ddf81006de096052a695aa969",
-      "old_lock_sha256": "8fec7a8ec37a446a631bf112ae0f546f47f1f1b96b5ed5f1f01fd54adc697517"
+      "new_sha256": "a81d1ba013eb4afcfc85c86d627388c18829138c3acea3dbfed4f86a0ea00d43",
+      "old_lock_sha256": "3ca98538dde20b3f36bd507017ee12c924d2434ddf81006de096052a695aa969"
     },
     "spec_file": "haveged.spec",
     "status": "existing"
@@ -69,5 +69,5 @@
   },
   "mode": "update",
   "package": "haveged",
-  "run_id": "20260502T150724Z"
+  "run_id": "20260524T212750Z"
 }

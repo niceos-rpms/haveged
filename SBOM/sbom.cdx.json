@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1.9.20-1"
+          "value": "1.9.22-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "3ca98538dde20b3f36bd507017ee12c924d2434ddf81006de096052a695aa969"
+          "value": "a81d1ba013eb4afcfc85c86d627388c18829138c3acea3dbfed4f86a0ea00d43"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "4688a36c4d008dcc5598f2ad6efe954825e6f01a881aecece402d67b7868784f"
+          "value": "2b355fb9c23311cfe8846dbe0b5023f455d2c0addd6eb45c15aa6a6b582c8083"
         }
       ],
-      "purl": "pkg:rpm/haveged@1.9.20-1",
+      "purl": "pkg:rpm/haveged@1.9.22-1",
       "type": "library",
-      "version": "1.9.20-1"
+      "version": "1.9.22-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "215d64f98e84ad30795dcf3b58a10c8a821589f8967057c570da0b5e83de2c52"
+          "content": "864dd83eed4141059dd33d32433ffab50ac36b52482da39ece081ca94642af02"
         }
       ],
-      "name": "haveged-1.9.20.tar.gz",
+      "name": "haveged-1.9.22.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/jirka-h/haveged/archive/refs/tags/v1.9.20.tar.gz#haveged-1.9.20.tar.gz"
+          "value": "https://github.com/jirka-h/haveged/archive/refs/tags/v1.9.22.tar.gz#haveged-1.9.22.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "haveged-1.9.20.tar.gz"
+          "value": "haveged-1.9.22.tar.gz"
         }
       ],
       "type": "file"
@@ -118,20 +118,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1.9.20-1"
+          "value": "1.9.22-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "3ca98538dde20b3f36bd507017ee12c924d2434ddf81006de096052a695aa969"
+          "value": "a81d1ba013eb4afcfc85c86d627388c18829138c3acea3dbfed4f86a0ea00d43"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "4688a36c4d008dcc5598f2ad6efe954825e6f01a881aecece402d67b7868784f"
+          "value": "2b355fb9c23311cfe8846dbe0b5023f455d2c0addd6eb45c15aa6a6b582c8083"
         }
       ],
-      "purl": "pkg:rpm/haveged@1.9.20-1",
+      "purl": "pkg:rpm/haveged@1.9.22-1",
       "type": "library",
-      "version": "1.9.20-1"
+      "version": "1.9.22-1"
     },
     "tools": [
       {
